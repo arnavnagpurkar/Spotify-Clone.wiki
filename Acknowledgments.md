@@ -1,0 +1,1 @@
+I would like to acknowledge myself, [@arnavnagpurkar](https://github.com/arnavnagpurkar), as the sole contributor to the development of this Spotify Clone project.
