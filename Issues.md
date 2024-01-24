@@ -1,0 +1,3 @@
+- You can post issues [here](https://github.com/arnavnagpurkar/Spotify-Clone/issues).
+- Your issue will be checked by the developer and the required action will be taken
+- If there's any problem you are facing, you can also post that [here](https://github.com/arnavnagpurkar/Spotify-Clone/issues), developer will solve it.
