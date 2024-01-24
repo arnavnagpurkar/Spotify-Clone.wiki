@@ -1,4 +1,3 @@
-## Features:
 - Playlists
 - Responsive Design (includes hamburger)
 - Playback controls and volume seekbar
